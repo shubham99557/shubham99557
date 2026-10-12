@@ -1,177 +1,182 @@
  <div align="center">
 
-# SHUBHAM RAJ
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:312E81,100:0891B2&text=SHUBHAM%20RAJ&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20PRODUCT%20ENGINEERING&descAlignY=60&descSize=15&animation=twinkling" width="100%" alt="Shubham Raj — Software Developer" />
 
-### Software Developer | AI Product Engineering Apprentice @ ActTrident
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+real-world+software+products;AI+%26+Backend+Engineering;React+%7C+Django+%7C+REST+APIs;Turning+ideas+into+working+applications" alt="Animated developer introduction" />
+</a>
 
-Building practical software products, backend systems, and AI-powered applications.
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shubham99557.github.io/portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shubham99557)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shubham-raj-313740285/)
-
-</div>
-
----
-
-## PROFESSIONAL SUMMARY
-
-I am a Computer Science and Engineering student at **Sikkim Manipal Institute of Technology (SMIT), graduating in 2027**, with a strong interest in software engineering, backend development, and AI-powered products.
-
-Currently, I am working as an **AI Product Engineering Apprentice at ActTrident**, where I am gaining practical exposure to product engineering, web technologies, and application development.
-
-Alongside my apprenticeship, I am building **ServiceHub**, a digital services marketplace designed to connect customers with service providers through a structured, technology-driven platform.
-
-I enjoy transforming ideas into functional applications, designing reliable APIs, solving technical problems, and continuously improving my engineering skills.
-
-### CURRENT FOCUS
-
-- **Professional Experience:** AI Product Engineering Apprentice at ActTrident.
-- **Product Development:** Building and improving ServiceHub.
-- **Backend Engineering:** Django, REST APIs, authentication, and database integration.
-- **Frontend Development:** React, JavaScript, and modern web interfaces.
-- **Applied AI:** Exploring AI-powered applications and intelligent software solutions.
-
----
-
-## PROFESSIONAL EXPERIENCE
-
-### AI Product Engineering Apprentice — ActTrident
-
-*XPRIDE Apprenticeship Programme*
-
-Currently gaining hands-on experience in AI product engineering and web technology, with a focus on developing and improving practical software applications.
-
-- Contributing to product development and engineering workflows.
-- Working with web technologies and application-level functionality.
-- Exploring AI-assisted development, testing, debugging, and iterative improvements.
-- Collaborating on technical tasks and implementing changes within a development workflow.
-
-*My responsibilities and contributions continue to evolve as I progress through the apprenticeship.*
-
----
-
-## TECHNICAL SKILLS
-
-**Programming Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Frontend Development**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & Databases**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
-
-**Areas of Interest**
-
-Software Engineering · AI Product Development · Backend Systems · API Design · Application Security · Machine Learning
-
----
-
-## FEATURED PROJECTS
-
-### 01. ServiceHub — Digital Services Marketplace
-
-A web-based marketplace designed to connect customers with digital service providers and manage the service-request lifecycle.
-
-**Key Features**
-- Customer and provider registration with role-based workflows.
-- Service discovery, provider listings, and project requests.
-- Request acceptance, project delivery, and customer approval workflows.
-- Payment integration and manually managed provider payouts.
-- Notifications and chat functionality.
-
-**Technology Stack:** React, Vite, Django REST Framework, PostgreSQL, JWT, Razorpay.
-
-[Live Platform](https://www.servicehubapp.in) · [GitHub Repository](https://github.com/shubham99557/ServiceMarketplace)
-
-### 02. EV Battery Management System
-
-An academic project exploring electric vehicle battery management through software and machine learning technologies.
-
-**Focus Areas:** Web application development, data processing, and machine learning.
-
-[View Repository](https://github.com/shubham99557/EV-Battery-Management-System)
-
-### 03. Kartloop — E-Commerce Platform
-
-An e-commerce project exploring online shopping workflows, product management, and AI-assisted commerce features.
-
-**Focus Areas:** Web development, backend workflows, and e-commerce functionality.
-
-[View Repository](https://github.com/shubham99557/kartloop)
-
-### 04. eLibrary — Digital Library
-
-A digital library application designed to help users discover, search, and access digital books through a web interface.
-
-**Focus Areas:** Django development, database management, authentication, and digital content access.
-
-[View Repository](https://github.com/shubham99557/eLibrary)
-
-### 05. Resume Extraction Engine
-
-A Python-based project focused on extracting structured information from resume documents to support document processing and recruitment-related automation.
-
-**Focus Areas:** Python, text extraction, and document processing.
-
-[View Repository](https://github.com/shubham99557/document_ext_eng)
-
----
-
-## GITHUB ANALYTICS
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shubham99557&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shubham99557&layout=compact&hide_border=true&theme=github_dark&langs_count=6)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=shubham99557&theme=github-dark-blue&hide_border=true)
+<a href="https://shubham99557.github.io/portfolio/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio"/>
+</a>
+<a href="https://www.linkedin.com/in/shubham-raj-313740285/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/shubham99557">
+  <img src="https://img.shields.io/badge/GITHUB-Explore-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+</a>
 
 </div>
 
 ---
 
-## EDUCATION
+## `whoami` — A little about me
 
-**B.Tech — Computer Science & Engineering**
+I'm **Shubham Raj**, a Computer Science and Engineering student at **Sikkim Manipal Institute of Technology**, graduating in 2027, with a focus on software engineering, backend development, and AI-powered applications.
 
-Sikkim Manipal Institute of Technology (SMIT)  
-Expected Graduation: 2027
+Currently, I'm an **AI Product Engineering Apprentice at ActTrident**, through the XPRIDE Apprenticeship Programme. I also build and deploy independent software projects, including ServiceHub, a digital-services marketplace.
+
+- 🔭 **Building:** ServiceHub and practical software products.
+- 💼 **Experience:** AI Product Engineering at ActTrident.
+- 🧠 **Exploring:** AI integrations, backend architecture, API design, and application security.
+- ⚙️ **Enjoy working with:** Python, Django, React, PostgreSQL, and REST APIs.
+- 🎓 **Education:** B.Tech CSE, SMIT — Class of 2027.
+- 🌐 **Portfolio:** [shubham99557.github.io/portfolio](https://shubham99557.github.io/portfolio/)
 
 ---
 
-## LET'S CONNECT
-
-I am interested in software engineering opportunities, AI product development, collaborative projects, and solving meaningful technical challenges.
-
-- **Portfolio:** [shubham99557.github.io/portfolio](https://shubham99557.github.io/portfolio/)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/shubham-raj-313740285/)
-- **GitHub:** [Explore my work](https://github.com/shubham99557)
-- **ServiceHub:** [Visit the platform](https://www.servicehubapp.in)
+## `tech_stack` — Tools I work with
 
 <div align="center">
 
-### BUILD • LEARN • INNOVATE
+<img src="https://skillicons.dev/icons?i=python,js,react,vite,tailwind,django,fastapi,nodejs,express,postgres,sqlite,html,css,git,github,postman&perline=8" alt="Technology stack icons"/>
 
-*Focused on continuous learning and building software that makes a difference.*
+</div>
+
+**Core areas:** Software development · Backend engineering · REST API development · AI integration · Database design · Web application development
+
+---
+
+## `featured_projects` — Things I've built
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚡ AI-Based EV Battery Management System
+
+An intelligent battery-monitoring application featuring battery health analytics, state-of-charge monitoring, diagnostics, predictive insights, and safety alerts.
+
+**Stack:** React · Vite · Django · Python
+
+[↗ Live application](https://ai-battery-management-system.vercel.app/) · [Source code](https://github.com/shubham99557/EV-Battery-Management-System)
+
+</td>
+<td width="50%" valign="top">
+
+### 📊 InkPulse — Content Intelligence
+
+A full-stack analytics platform that explores reader behavior, content performance, engagement, reading depth, and attention metrics.
+
+**Stack:** React · Vite · Django REST Framework · GA4
+
+[↗ Live application](https://shubham99557.github.io/inkpulse/) · [Frontend](https://github.com/shubham99557/inkpulse) · [Backend](https://github.com/shubham99557/inkpulse-backend)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛍️ KartLoop — AI-Powered Marketplace
+
+A multi-vendor e-commerce application with vendor dashboards, shopping workflows, an AI shopping assistant, product reviews, and shipping integration.
+
+**Stack:** Python · Django · Bootstrap · SQLite
+
+[↗ Live application](https://kartloop7.pythonanywhere.com/) · [Source code](https://github.com/shubham99557/kartloop)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 LLM Output Validator
+
+A full-stack application for validating AI-generated JSON against schemas, retrying invalid outputs, recording failures, and tracking validation metrics.
+
+**Stack:** React · Node.js · Express · Zod · SQLite
+
+[↗ Explore repository](https://github.com/shubham99557/llm-output-validator)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 AI Resume Extraction Engine
+
+An AI-assisted document processing system that extracts structured resume information from PDFs, validates the result, and stores the data.
+
+**Stack:** Python · FastAPI · Gemini API · Streamlit · SQLite
+
+[↗ Explore repository](https://github.com/shubham99557/document_ext_eng)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 ServiceHub — Digital Services Marketplace
+
+A marketplace designed to connect customers with digital service providers, supporting service discovery, project requests, delivery workflows, and payment approval.
+
+**Stack:** React · Django REST Framework · PostgreSQL · JWT
+
+[↗ Visit ServiceHub](https://www.servicehubapp.in) · [Repository](https://github.com/shubham99557/ServiceMarketplace)
+
+*Repository access is restricted; the source link may require permission.*
+
+</td>
+</tr>
+</table>
+
+**More projects:** [CRPF eLibrary](https://github.com/shubham99557/eLibrary) · [DayFlow Task Scheduler](https://github.com/shubham99557/dayflow-task-scheduler)
+
+---
+
+## `engineering_log` — Recent work
+
+<details>
+<summary><b>Production hardening · ServiceMarketplace</b></summary>
+
+Worked on a dedicated security-hardening change set for the ServiceHub backend.
+
+- **Pull request:** [#2 — Security: complete phase-1 production hardening](https://github.com/shubham99557/ServiceMarketplace/pull/2)
+- **Status:** Merged into `main`
+- **Merged:** October 12, 2026
+
+</details>
+
+---
+
+## `github_activity` — Public profile stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shubham99557&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubham99557&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8" alt="Most used public repository languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shubham99557&theme=transparent&hide_border=true&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" alt="GitHub contribution streak"/>
+
+</div>
+
+*Stats cards depend on their hosting services and generally reflect public repository activity. Private repository statistics may not appear.*
+
+---
+
+## `connect()` — Let's connect
+
+Interested in software engineering, AI applications, backend systems, and building useful products.
+
+<div align="center">
+
+<a href="https://shubham99557.github.io/portfolio/">Portfolio</a> •
+<a href="https://www.linkedin.com/in/shubham-raj-313740285/">LinkedIn</a> •
+<a href="https://github.com/shubham99557">GitHub</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0891B2,100:0F172A" width="100%" alt=""/>
+
+<sub>Designed with curiosity. Built with code. Improved with every iteration.</sub>
 
 </div>
