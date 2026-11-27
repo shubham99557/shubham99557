@@ -35,20 +35,18 @@ Building practical software products with **Python, React, Django, APIs, AI, and
 
 ## 01 / ABOUT
 
-I'm a Computer Science and Engineering student at **Sikkim Manipal Institute of Technology**, graduating in 2027, focused on building reliable and useful software.
+I'm a Computer Science and Engineering student at **Sikkim Manipal Institute of Technology**, graduating in 2027, focused on building reliable, useful software.
 
-I'm an **AI Product Engineer at ActTrident**, contributing to software engineering, product development, application interfaces, security improvements, testing, and AI-powered solutions.
-
-My professional experience involves collaborating on real-world product development, improving application reliability, implementing user-facing features, resolving technical issues, and contributing through collaborative engineering workflows.
+I'm currently working as an **AI Product Engineer at ActTrident**, contributing to AI-powered products, intelligent automation, product engineering, and application development.
 
 Alongside my professional work, I build independent software products spanning full-stack applications, backend systems, AI integrations, multi-agent architectures, and data-driven platforms.
 
 My approach is simple: understand the problem, design a maintainable solution, build it, test it, and continuously improve it.
 
-- **Current role:** AI Product Engineer at ActTrident
+- **Currently:** AI Product Engineer at ActTrident
 - **Building:** ServiceHub — a digital services marketplace
 - **Exploring:** AI agents, multi-agent systems, and intelligent automation
-- **Core focus:** Backend engineering, APIs, full-stack development, application security, and AI integration
+- **Core focus:** Backend engineering, APIs, full-stack development, and AI integration
 - **Education:** B.Tech Computer Science & Engineering, SMIT — 2027
 - **Portfolio:** [Explore my work →](https://shubham99557.github.io/portfolio/)
 
@@ -76,7 +74,7 @@ My approach is simple: understand the problem, design a maintainable solution, b
 
 </div>
 
-**Areas of interest:** Software engineering · REST API design · Database modeling · AI-powered applications · Multi-agent systems · Application security · Enterprise software · Production deployment
+**Areas of interest:** Software engineering · REST API design · Database modeling · AI-powered applications · Multi-agent systems · Application security · Production deployment
 
 ---
 
@@ -123,64 +121,49 @@ A battery-monitoring application with battery health metrics, state-of-charge mo
 
 ---
 
-## 04 / PROFESSIONAL EXPERIENCE & ENGINEERING
+## 04 / ENGINEERING ACTIVITY
 
-### AI Product Engineer — ActTrident
+### ActTrident — AI Product Engineering
 
-Contributing to the development and continuous improvement of software products and intelligent applications.
+Contributing to the development and improvement of AI-powered products, enterprise applications, intelligent automation, and multi-agent workflows.
 
-**Key areas of contribution:**
+Areas of engineering work include:
 
-- **Product Engineering:** Developing and improving application features with a focus on reliability, maintainability, and usability.
-- **Frontend Development:** Building and refining responsive user interfaces, dashboards, navigation, and user experiences.
-- **Backend Development:** Working with application services, APIs, data handling, and integration workflows.
-- **Application Security:** Contributing to security improvements, access-control workflows, device-related functionality, and safer application behaviour.
-- **Testing & Debugging:** Identifying issues, improving application behaviour, fixing bugs, and validating changes.
-- **AI Integration:** Exploring and implementing AI-powered workflows and intelligent application features.
-- **Collaboration:** Working with developers through Git, GitHub, branches, code reviews, and pull requests.
-- **Continuous Improvement:** Contributing to product quality, performance, consistency, and user experience.
+- AI-powered lead discovery and sales automation.
+- Multi-agent orchestration and AI-assisted workflows.
+- Product UI/UX improvements and application development.
+- Security-focused human approval workflows.
+- Backend APIs, integrations, and system reliability.
 
-**Professional GitHub Activity**
+### ServiceHub — Production Engineering
 
-<div align="center">
-
-<a href="https://github.com/ActtridentDev">
-  <img src="https://img.shields.io/badge/ACTTRIDENT-ORGANISATION-1E293B?style=for-the-badge&logo=github&logoColor=67E8F9" alt="ActTrident organisation"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/ActtridentDev/B2B_Acttrident/pulls?q=is%3Apr+author%3Ashubham99557">
-  <img src="https://img.shields.io/badge/VIEW-MERGED_AND_OPEN_PULL_REQUESTS-238636?style=for-the-badge&logo=github&logoColor=white" alt="Professional pull requests"/>
-</a>
-
-<br/><br/>
-
-<sub>Public contribution links are provided for professional activity. Organisation-internal implementation details are intentionally not disclosed.</sub>
-
-</div>
-
-### Independent Engineering — ServiceHub
-
-Developing ServiceHub as a production-oriented digital services marketplace.
-
-- Built a full-stack application with React and Django REST Framework.
-- Implemented authentication, API integration, and database workflows.
-- Worked on payment integration and request-management processes.
-- Improved application security and production readiness.
-- Developed responsive layouts and user-facing dashboard experiences.
+Working on improving ServiceHub as a production-oriented digital services marketplace.
 
 <div align="center">
 
 <a href="https://github.com/shubham99557/ServiceMarketplace/pull/2">
-  <img src="https://img.shields.io/badge/PR_%232-MERGED-238636?style=for-the-badge&logo=github&logoColor=white" alt="Merged security pull request"/>
+  <img src="https://img.shields.io/badge/PR_%232-MERGED-238636?style=for-the-badge&logo=github&logoColor=white" alt="Merged pull request"/>
 </a>
 
 <br/><br/>
 
+**Security: Complete Phase-1 Production Hardening**
+
+`Merged · 12 October 2026`
+
+[Review the security pull request →](https://github.com/shubham99557/ServiceMarketplace/pull/2)
+
+<br/>
+
 <a href="https://github.com/shubham99557/ServiceMarketplace/pull/6">
-  <img src="https://img.shields.io/badge/PR_%236-UI_IMPROVEMENTS-1E293B?style=for-the-badge&logo=github&logoColor=67E8F9" alt="UI improvements pull request"/>
+  <img src="https://img.shields.io/badge/PR_%236-SERVICEHUB_UI-1E293B?style=for-the-badge&logo=github&logoColor=67E8F9" alt="ServiceHub UI pull request"/>
 </a>
+
+<br/><br/>
+
+**Landing page, dashboard consistency, mobile drawer, and dark-mode improvements**
+
+[Review the UI pull request →](https://github.com/shubham99557/ServiceMarketplace/pull/6)
 
 </div>
 
@@ -216,7 +199,7 @@ Developing ServiceHub as a production-oriented digital services marketplace.
 
 </div>
 
-<sub>GitHub statistics and contribution graphs are dynamically generated by third-party services. Private repository activity may not be included.</sub>
+<sub>Note: GitHub statistics and contribution graphs are dynamically generated by third-party services. Private repository activity may not be included. Availability and displayed figures depend on each service.</sub>
 
 ---
 
@@ -245,4 +228,3 @@ I'm interested in opportunities to learn, collaborate, engineer useful products,
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:0F172A,50:6366F1,100:22D3EE" alt=""/>
 
 </div>
-
