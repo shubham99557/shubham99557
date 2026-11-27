@@ -107,23 +107,7 @@ ServiceHub is my independent marketplace project, designed around service discov
 
 <div align="center">
 
-### 02 — INKPULSE
-
-**Content intelligence and reader engagement analytics.**
-
-</div>
-
-A full-stack analytics platform exploring content performance, reader activity, engagement, attention, and reading behavior.
-
-`React` `Vite` `Django REST Framework` `Google Analytics 4`
-
-**Links:** [Live application](https://shubham99557.github.io/inkpulse/) · [Frontend](https://github.com/shubham99557/inkpulse) · [Backend](https://github.com/shubham99557/inkpulse-backend)
-
----
-
-<div align="center">
-
-### 03 — AI-BASED EV BATTERY MANAGEMENT SYSTEM
+### 02 — AI-BASED EV BATTERY MANAGEMENT SYSTEM
 
 **Battery monitoring, diagnostics, and predictive analytics.**
 
@@ -134,88 +118,6 @@ A battery-monitoring application with battery health metrics, state-of-charge mo
 `Python` `Django` `React` `Vite`
 
 **Links:** [Live application](https://ai-battery-management-system.vercel.app/) · [Source code](https://github.com/shubham99557/EV-Battery-Management-System)
-
----
-
-<div align="center">
-
-### 04 — LLM OUTPUT VALIDATOR
-
-**Structured validation for AI-generated responses.**
-
-</div>
-
-A full-stack application for schema-based JSON validation, retry logic, failure tracking, and metrics.
-
-`React` `Node.js` `Express` `Zod` `SQLite`
-
-**Link:** [Explore repository](https://github.com/shubham99557/llm-output-validator)
-
----
-
-<div align="center">
-
-### 05 — AI RESUME EXTRACTION ENGINE
-
-**Turning unstructured resume PDFs into structured information.**
-
-</div>
-
-An AI-assisted document processing application using PDF text extraction, structured output, validation, and database storage.
-
-`Python` `FastAPI` `Gemini API` `Streamlit` `SQLite`
-
-**Link:** [Explore repository](https://github.com/shubham99557/document_ext_eng)
-
----
-
-<div align="center">
-
-### 06 — ACTTRIDENT AI SALES OUTREACH AGENT
-
-**AI-powered B2B lead discovery, qualification, and multi-channel outreach.**
-
-</div>
-
-An AI-powered sales automation platform designed to discover and qualify leads, research companies, manage outreach campaigns, and coordinate communication across email, WhatsApp, and LinkedIn.
-
-Features include human-approved outreach, campaign management, CRM workflows, security controls, and local AI integration.
-
-`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Ollama`
-
-**Link:** [Explore repository](https://github.com/shubham99557/message-agent)
-
----
-
-<div align="center">
-
-### 07 — ACTTRIDENT AI COMMAND CENTER
-
-**Multi-agent AI automation for research, content creation, and productivity.**
-
-</div>
-
-An AI-powered command center built around specialized agents for research, content strategy, scriptwriting, video production, social media management, Gmail assistance, and analytics.
-
-Designed with human approval workflows and security controls before consequential external actions.
-
-`Python` `FastAPI` `React` `Vite` `SQLite` `FFmpeg` `AI Agents`
-
-**Link:** [Explore repository](https://github.com/shubham99557/social-media-agent)
-
----
-
-<div align="center">
-
-### MORE PROJECTS
-
-</div>
-
-| Project | What it does | Repository |
-|---|---|---|
-| KartLoop | Multi-vendor e-commerce marketplace | [View project](https://github.com/shubham99557/kartloop) |
-| eLibrary | Digital library management system | [View project](https://github.com/shubham99557/eLibrary) |
-| DayFlow | Task scheduling, time tracking, and goals | [View project](https://github.com/shubham99557/dayflow-task-scheduler) |
 
 ---
 
