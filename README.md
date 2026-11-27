@@ -37,16 +37,19 @@ Building practical software products with **Python, React, Django, APIs, AI, and
 
 I'm a Computer Science and Engineering student at **Sikkim Manipal Institute of Technology**, graduating in 2027, focused on building reliable, useful software.
 
-I'm currently working as an **AI Product Engineer at ActTrident**, contributing to AI-powered products, intelligent automation, product engineering, and application development.
+I'm an **AI Product Engineer at ActTrident**, contributing to B2B and B2C product engineering, enterprise dashboards, desktop applications, security features, AI-powered workflows, and application development.
+
+My professional engineering work includes developing and improving production-facing features, implementing security and device-protection functionality, building enterprise dashboard experiences, and contributing through collaborative GitHub pull requests.
 
 Alongside my professional work, I build independent software products spanning full-stack applications, backend systems, AI integrations, multi-agent architectures, and data-driven platforms.
 
 My approach is simple: understand the problem, design a maintainable solution, build it, test it, and continuously improve it.
 
-- **Currently:** AI Product Engineer at ActTrident
+- **Current role:** AI Product Engineer at ActTrident
+- **Organisation:** ActTrident — B2B and B2C product engineering
 - **Building:** ServiceHub — a digital services marketplace
 - **Exploring:** AI agents, multi-agent systems, and intelligent automation
-- **Core focus:** Backend engineering, APIs, full-stack development, and AI integration
+- **Core focus:** Backend engineering, APIs, full-stack development, security, and AI integration
 - **Education:** B.Tech Computer Science & Engineering, SMIT — 2027
 - **Portfolio:** [Explore my work →](https://shubham99557.github.io/portfolio/)
 
@@ -74,7 +77,7 @@ My approach is simple: understand the problem, design a maintainable solution, b
 
 </div>
 
-**Areas of interest:** Software engineering · REST API design · Database modeling · AI-powered applications · Multi-agent systems · Application security · Production deployment
+**Areas of interest:** Software engineering · REST API design · Database modeling · AI-powered applications · Multi-agent systems · Application security · Enterprise software · Production deployment
 
 ---
 
@@ -121,21 +124,85 @@ A battery-monitoring application with battery health metrics, state-of-charge mo
 
 ---
 
-## 04 / ENGINEERING ACTIVITY
+## 04 / PROFESSIONAL ENGINEERING CONTRIBUTIONS
 
-### ActTrident — AI Product Engineering
+### ActTrident — AI Product Engineer
 
-Contributing to the development and improvement of AI-powered products, enterprise applications, intelligent automation, and multi-agent workflows.
+Contributing to the engineering and improvement of ActTrident's B2B and B2C products.
 
-Areas of engineering work include:
+**B2B Enterprise Product Engineering**
 
-- AI-powered lead discovery and sales automation.
-- Multi-agent orchestration and AI-assisted workflows.
-- Product UI/UX improvements and application development.
-- Security-focused human approval workflows.
-- Backend APIs, integrations, and system reliability.
+Worked across the desktop application, gateway, enterprise server, security features, and admin dashboard.
 
-### ServiceHub — Production Engineering
+Key contributions include:
+
+- **Desktop application:** Contributed to replacing the B2B Electron shell with the B2C desktop application.
+- **Gateway engineering:** Integrated and synchronised gateway modules, tests, scripts, and legacy UI components.
+- **Device protection:** Worked on device-protection modules, Behaviour Watch, and Secret Guard.
+- **Enterprise policy:** Implemented signed company-policy handling, verification, and device-side policy application.
+- **Enterprise server:** Contributed to governance schemas, migrations, contracts, rollback scripts, and server APIs.
+- **Browser extension:** Contributed to synchronising the browser extension with the B2C version.
+- **Admin dashboard:** Built and improved enterprise dashboard pages, navigation, overview layouts, security views, and policy-related experiences.
+- **Security hardening:** Worked on company-policy enforcement, audit integrity, rate limiting, proxy handling, and secure backup behaviour.
+
+**Major B2B Pull Requests**
+
+| Pull Request | Contribution |
+|---|---|
+| [#59–#73](https://github.com/ActtridentDev/B2B_Acttrident/pull/73) | 15-PR implementation series covering desktop, gateway, device protection, enterprise policy, server, and dashboard |
+| [#75](https://github.com/ActtridentDev/B2B_Acttrident/pull/75) | Final integration of the implementation series and review fixes — 36 commits |
+| [#77](https://github.com/ActtridentDev/B2B_Acttrident/pull/77) | AI Control Assurance and dashboard review fixes |
+| [#109](https://github.com/ActtridentDev/B2B_Acttrident/pull/109) | Server test fixes and India-time pagination correction |
+| [#110](https://github.com/ActtridentDev/B2B_Acttrident/pull/110) | Live dashboard figures for findings, AI usage, savings, and active devices |
+| [#115](https://github.com/ActtridentDev/B2B_Acttrident/pull/115) | Enterprise Console V9 dashboard |
+| [#117](https://github.com/ActtridentDev/B2B_Acttrident/pull/117) | Audit log and dashboard behaviour fixes |
+
+**Recent B2B Work — Open Pull Requests**
+
+- [PR #118](https://github.com/ActtridentDev/B2B_Acttrident/pull/118) — Security hardening, company-policy fixes, and dashboard improvements. 8 commits.
+- [PR #119](https://github.com/ActtridentDev/B2B_Acttrident/pull/119) — Enterprise admin dashboard pages, server APIs, and UX improvements. 21 commits. Stacked on PR #118.
+
+<sub>PR #118 and PR #119 are open, not merged.</sub>
+
+**B2C Product Engineering**
+
+Contributed to the B2C desktop application and product experience, including:
+
+- Phone-lock reliability and recovery behaviour.
+- Multi-factor authentication and authenticator improvements.
+- Secure unlock flows and authorization checks.
+- Browser extension reporting and dashboard data accuracy.
+- Scan progress, cancellation, and device-control UX.
+- Product UI consistency and settings improvements.
+
+**Selected B2C Pull Requests**
+
+- [PR #471](https://github.com/ActtridentDev/b2c-Acttrident/pull/471) — Phone-lock and MFA fixes; 24 commits. Merged.
+- [PR #472](https://github.com/ActtridentDev/b2c-Acttrident/pull/472) — Release 1.3.12: phone-lock and authenticator fixes. Merged.
+- [PR #455](https://github.com/ActtridentDev/b2c-Acttrident/pull/455) — Browser-blocking figures and dashboard reporting. Merged.
+- [PR #377](https://github.com/ActtridentDev/b2c-Acttrident/pull/377) — B2C UI improvements, overview, sidebar, naming, and data correctness. Open.
+- [PR #478](https://github.com/ActtridentDev/b2c-Acttrident/pull/478) — Assistant naming and Settings search. Open.
+
+### GitHub Collaboration Activity
+
+<div align="center">
+
+<a href="https://github.com/ActtridentDev/B2B_Acttrident/pulls?q=is%3Apr+author%3Ashubham99557">
+  <img src="https://img.shields.io/badge/B2B_ACTTRIDENT-82_MERGED_PRs-238636?style=for-the-badge&logo=github&logoColor=white" alt="B2B merged pull requests"/>
+</a>
+<a href="https://github.com/ActtridentDev/b2c-Acttrident/pulls?q=is%3Apr+author%3Ashubham99557">
+  <img src="https://img.shields.io/badge/B2C_ACTTRIDENT-17_MERGED_PRs-238636?style=for-the-badge&logo=github&logoColor=white" alt="B2C merged pull requests"/>
+</a>
+
+<br/><br/>
+
+**99 merged pull requests across the two reviewed ActTrident repositories**
+
+<sub>82 merged in B2B and 17 merged in B2C. Four additional PRs were open when reviewed on 27 November 2026.</sub>
+
+</div>
+
+### ServiceHub — Independent Product Engineering
 
 Working on improving ServiceHub as a production-oriented digital services marketplace.
 
